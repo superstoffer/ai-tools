@@ -1,7 +1,26 @@
 # AI Tools
 
-- [img2threejs](https://github.com/img2threejs/img2threejs) — Rebuilds the object in a reference image as a code-only, procedural, animation-ready Three.js model. Token-efficient image-to-3D.
+## Design & visuals
+
 - [impeccable](https://github.com/pbakaus/impeccable) — A design language that makes an AI harness better at design.
 - [awesome-claude-design](https://github.com/VoltAgent/awesome-claude-design) — 68 ready-to-use design system inspirations in `DESIGN.md` format. Drop one in, scaffold a full UI in one shot.
-- [taste-skill](https://shyft.ai/repos/leonxlnx-taste-skill) — A curated collection of AI skills for development workflows in Claude Code and Cursor ([source](https://github.com/leonxlnx/taste-skill)).
+- [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) — Anthropic skill for distinctive, intentional UI design — aesthetic direction and typography that don't read as templated defaults.
+- [web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) — Vercel Labs' guidelines for building web interfaces, as a rules file agents can follow.
+- [img2threejs](https://github.com/img2threejs/img2threejs) — Rebuilds the object in a reference image as a code-only, procedural, animation-ready Three.js model. Token-efficient image-to-3D.
+
+## Workflow & methodology
+
 - [superpowers](https://github.com/obra/superpowers) — An agentic skills framework and software development methodology.
+- [spartan-ai-toolkit](https://github.com/spartan-stratos/spartan-ai-toolkit) — An engineering discipline layer for Claude Code: 27 commands, 9 coding rules, 8 skills and 2 agents that enforce process across a team.
+- [mattpocock/skills](https://github.com/mattpocock/skills) — "Skills for Real Engineers." Small, composable, model-agnostic skills meant to be forked and adapted rather than adopted wholesale.
+- [taste-skill](https://shyft.ai/repos/leonxlnx-taste-skill) — A curated collection of AI skills for development workflows in Claude Code and Cursor ([source](https://github.com/leonxlnx/taste-skill)).
+
+## Code quality & testing
+
+- [code-simplifier](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-simplifier) — Official Anthropic plugin. Agent that simplifies recently changed code for clarity and consistency while preserving behaviour.
+- [ponytail](https://github.com/DietrichGebert/ponytail) — Makes the agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) — Anthropic skill for driving local web apps with Playwright: verify frontend behaviour, capture screenshots, read browser logs.
+
+## Understanding codebases
+
+- [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) — Turns any codebase, knowledge base or docs into an interactive knowledge graph you can explore, search and ask questions about. Works across Claude Code, Codex, Cursor, Copilot and Gemini CLI.
