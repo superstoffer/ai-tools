@@ -9,6 +9,7 @@
 - [img2threejs](https://github.com/img2threejs/img2threejs) — Rebuilds the object in a reference image as a code-only, procedural, animation-ready Three.js model. Token-efficient image-to-3D.
 - [img2obj](https://github.com/vinhhien112/img2obj) — A Codex plugin that turns attached object images into code-only, animation-ready procedural Three.js models.
 - [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) — A curated list of Claude Skills, resources, and tools for customizing Claude AI workflows.
+- [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 ## Workflow & methodology
 
@@ -19,6 +20,7 @@
 - [agent-skills](https://github.com/addyosmani/agent-skills) — Production-grade engineering skills for AI coding agents (Claude Code, Codex, Cursor, Antigravity).
 - [claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow) — A ready-to-fork Claude Code template with multi-agent review and quality gates.
 - [qiushi-skill](https://github.com/HughYau/qiushi-skill) — A methodology skill: investigate first, focus on the main contradiction, validate in practice, keep pushing until the work is done.
+- [t3code](https://github.com/pingdotgg/t3code) — The open-source control plane for coding agents: run and approve Claude Code, Codex and more from any computer or phone.
 
 ## Code quality & testing
 
